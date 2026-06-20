@@ -1,0 +1,18 @@
+Role: Entry-Level Software Engineer (Back-End Focus)
+Company: Innovative App Lab LLC
+Location: Austin, TX (Hybrid)
+
+ABOUT US
+We build cutting-edge consumer applications. We are looking for eager juniors/interns who want to learn fast and write production-grade code.
+
+REQUIREMENTS
+- Proficient in Python.
+- Understanding of SQL and relational databases (PostgreSQL/MySQL).
+- Familiarity with containerization tools, specifically Docker.
+- Experience collaborating with Git and handling branch workflows.
+- Strong communication and interest in clean code architectures.
+
+BENEFITS
+- Competitive base salary.
+- Dedicated mentorship program.
+- Flexible work hours.

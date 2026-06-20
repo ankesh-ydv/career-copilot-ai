@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ats_01_strong_match",
+    "description": "CS Graduate matching 80%+ of requirements for a Junior Backend role",
+    "inputs": {
+      "candidate_skills": ["Python", "FastAPI", "Docker", "Git", "SQL"],
+      "job_requirements": ["Python", "Docker", "REST APIs", "SQL", "Teamwork"]
+    },
+    "expected": {
+      "min_ats_score": 80,
+      "matched_keywords": ["Python", "Docker", "SQL"],
+      "missing_keywords": ["Teamwork"]
+    }
+  },
+  {
+    "id": "ats_02_poor_match",
+    "description": "Frontend developer applying for a low-level Systems C++ Engineer role",
+    "inputs": {
+      "candidate_skills": ["React", "HTML/CSS", "Javascript", "Tailwind"],
+      "job_requirements": ["C++", "Linux Kernel", "Memory Management", "Multi-threading"]
+    },
+    "expected": {
+      "max_ats_score": 30,
+      "matched_keywords": [],
+      "missing_keywords": ["C++", "Linux Kernel", "Memory Management"]
+    }
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "road_01_backend_sprint",
+    "description": "Roadmap verification targeting SQL and Docker gaps",
+    "inputs": {
+      "missing_skills": ["SQL", "Docker"],
+      "target_role": "Backend Developer"
+    },
+    "expected": {
+      "roadmap_weeks": 4,
+      "contains_weekly_keys": ["week", "focus", "action_items", "resources_or_projects"],
+      "expected_foci": ["Docker fundamentals", "SQL databases"]
+    }
+  }
+]

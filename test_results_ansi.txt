@@ -1,0 +1,16 @@
+test_ats_scoring (tests.test_agents.TestAgentsImplementation.test_ats_scoring) ... ok
+test_career_gap (tests.test_agents.TestAgentsImplementation.test_career_gap) ... ok
+test_career_roadmap (tests.test_agents.TestAgentsImplementation.test_career_roadmap) ... ok
+test_job_analysis (tests.test_agents.TestAgentsImplementation.test_job_analysis) ... ok
+test_market_intelligence (tests.test_agents.TestAgentsImplementation.test_market_intelligence) ... ok
+test_orchestrator_security_halt_e2e (tests.test_agents.TestAgentsImplementation.test_orchestrator_security_halt_e2e) ... ok
+test_orchestrator_success_e2e (tests.test_agents.TestAgentsImplementation.test_orchestrator_success_e2e) ... ok
+test_resume_analysis (tests.test_agents.TestAgentsImplementation.test_resume_analysis) ... ok
+test_security_guard_injection (tests.test_agents.TestAgentsImplementation.test_security_guard_injection) ... ok
+test_security_guard_malicious_commands (tests.test_agents.TestAgentsImplementation.test_security_guard_malicious_commands) ... ok
+test_security_guard_safe (tests.test_agents.TestAgentsImplementation.test_security_guard_safe) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.025s
+
+OK

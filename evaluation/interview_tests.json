@@ -1,0 +1,15 @@
+[
+  {
+    "id": "int_01_backend_interview",
+    "description": "Interview prep validation for junior developer with PostgreSQL gaps",
+    "inputs": {
+      "target_job_title": "Junior Backend Developer",
+      "missing_keywords": ["PostgreSQL"]
+    },
+    "expected": {
+      "min_questions": 3,
+      "expected_question_types": ["Technical", "Behavioral"],
+      "must_contain_keys": ["id", "type", "question", "intent", "key_evaluation_rubric", "sample_answer_tip"]
+    }
+  }
+]

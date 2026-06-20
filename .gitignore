@@ -1,0 +1,13 @@
+.venv/
+.streamlit/
+
+__pycache__/
+*.pyc
+
+.env
+.env.*
+
+artifacts/traces/
+artifacts/reports/
+
+*.log

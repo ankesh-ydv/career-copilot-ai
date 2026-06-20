@@ -1,0 +1,27 @@
+Jane Doe
+jane.doe@university.edu
++1 (555) 019-9922
+Austin, TX
+
+OBJECTIVE
+Motivated Computer Science senior seeking a software development internship or junior role to apply skills in Python, Docker, and REST API development.
+
+EDUCATION
+State University — B.S. in Computer Science (GPA: 3.8 / 4.0)
+Expected Graduation: May 2027
+
+SKILLS
+- Languages: Python, Java, SQL, Javascript
+- Developer Tools: Git, Docker, VS Code, Linux
+- Frameworks: FastAPI, Flask, pytest
+
+EXPERIENCE
+Software Developer Intern @ TechCorp Solutions (June 2025 - August 2025)
+- Automated data migration scripts in Python, saving 15 hours of manual work weekly.
+- Containerized local microservices with Docker to standardize development configurations across a team of 5.
+- Maintained REST API endpoints built on FastAPI.
+
+PROJECTS
+Task Tracker Application (Python, FastAPI, Git)
+- Built a multi-user task management application with OAuth2 authentication.
+- Wrote unit tests using pytest achieving 90%+ code coverage.

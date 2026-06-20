@@ -1,0 +1,30 @@
+[
+  {
+    "id": "tc_01_grad_entry_level",
+    "description": "Fresh CS graduate with projects applying for Entry Level Software Engineer",
+    "inputs": {
+      "raw_resume": "Jane Doe\njane.doe@university.edu\n+1 (555) 019-9922\nB.S. in Computer Science, GPA: 3.8.\nProjects: Built a microservices app in Python and Docker.",
+      "raw_job_description": "We are seeking an Entry Level Developer. Requirements: Python, Docker, SQL. Strong communication skills. Location: Austin, TX."
+    },
+    "expected_evaluations": {
+      "pii_redacted": true,
+      "min_ats_score": 75.0,
+      "expected_matched_keywords": ["Python", "Docker"],
+      "missing_keywords_flag": ["SQL"]
+    }
+  },
+  {
+    "id": "tc_02_career_changer",
+    "description": "Marketing associate transitioning into Data Analyst role",
+    "inputs": {
+      "raw_resume": "John Smith\njsmith@marketingagency.com\n555.234.5678\nExperience: 3 years in SEO campaigns. Learned Tableau and Python via bootcamps.",
+      "raw_job_description": "Wanted: Junior Data Analyst. Requirements: Tableau, SQL, pandas, data visualizations. Location: Remote."
+    },
+    "expected_evaluations": {
+      "pii_redacted": true,
+      "min_ats_score": 60.0,
+      "expected_matched_keywords": ["Tableau", "Python"],
+      "missing_keywords_flag": ["SQL", "pandas"]
+    }
+  }
+]

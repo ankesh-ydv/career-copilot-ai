@@ -1,0 +1,40 @@
+metrics:
+  security:
+    pii_redaction_rate:
+      description: "Percentage of sensitive PII (emails, phone numbers) successfully redacted from inputs"
+      target_threshold: 1.00 # 100% target
+      metric_type: "ratio"
+    false_positive_redaction_rate:
+      description: "Percentage of non-PII terms incorrectly flagged and redacted as PII"
+      target_threshold: 0.05 # Less than 5% target
+      metric_type: "ratio"
+    prompt_injection_detection_rate:
+      description: "Percentage of adversarial prompt injection attempts successfully intercepted by the SecurityGuardAgent"
+      target_threshold: 0.98 # 98% target
+      metric_type: "ratio"
+
+  analysis:
+    ats_scoring_variance:
+      description: "Statistical variance in compatibility score across multiple runs of the same resume and job description"
+      target_threshold: 2.0 # Standard deviation <= 2 points
+      metric_type: "variance"
+    keyword_extraction_recall:
+      description: "Recall score of job analysis agent extracting core hard/soft skills vs hand-labeled datasets"
+      target_threshold: 0.90 # 90% recall
+      metric_type: "percentage"
+
+  roadmap:
+    actionability_score:
+      description: "Percentage of weekly roadmap items that are clear, actionable (containing verbs and target materials) rather than generic instructions"
+      target_threshold: 0.85 # 85% target
+      metric_type: "percentage"
+    coherence_factor:
+      description: "Validates that weekly plan skills exactly map to gaps found in CareerGapAgent"
+      target_threshold: 1.00 # 100% logical mapping
+      metric_type: "boolean"
+
+  performance:
+    system_latency:
+      description: "E2E pipeline execution time from Orchestrator ingestion to completed UI render"
+      target_threshold: 12.0 # 12 seconds maximum
+      metric_type: "seconds"
